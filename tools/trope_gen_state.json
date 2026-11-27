@@ -1,0 +1,83 @@
+{
+ "jobs": {
+  "netrunner_a": "baa35411-46b5-4f8f-a42c-cb577818d2d7",
+  "netrunner_b": "4c413406-bd86-4713-9745-90185f6c912e",
+  "royale_soldier_a": "3452c21f-3307-457d-9e4e-a7dd38b925bf",
+  "royale_soldier_b": "f1ef2084-6c05-4c01-b166-53a621d88fa7",
+  "space_marine_a": "40ced3ed-b85f-42f8-a8e3-7488612a2cd0",
+  "space_marine_b": "872b637f-4164-4049-b6dd-f6b6c7018f34",
+  "survivor_a": "bade60a4-f05d-49b4-badb-ef67dc6b4a04"
+ },
+ "done": {
+  "netrunner_a": {
+   "east": "https://backblaze.pixellab.ai/file/pixellab-characters/6c4db6db-0a56-4dd9-b3d4-391d77f01e91/fa8813f2-912a-45a7-830d-37eb803f58db/rotations/east.png",
+   "west": "https://backblaze.pixellab.ai/file/pixellab-characters/6c4db6db-0a56-4dd9-b3d4-391d77f01e91/fa8813f2-912a-45a7-830d-37eb803f58db/rotations/west.png",
+   "north": "https://backblaze.pixellab.ai/file/pixellab-characters/6c4db6db-0a56-4dd9-b3d4-391d77f01e91/fa8813f2-912a-45a7-830d-37eb803f58db/rotations/north.png",
+   "south": "https://backblaze.pixellab.ai/file/pixellab-characters/6c4db6db-0a56-4dd9-b3d4-391d77f01e91/fa8813f2-912a-45a7-830d-37eb803f58db/rotations/south.png",
+   "north-east": "https://backblaze.pixellab.ai/file/pixellab-characters/6c4db6db-0a56-4dd9-b3d4-391d77f01e91/fa8813f2-912a-45a7-830d-37eb803f58db/rotations/north-east.png",
+   "north-west": "https://backblaze.pixellab.ai/file/pixellab-characters/6c4db6db-0a56-4dd9-b3d4-391d77f01e91/fa8813f2-912a-45a7-830d-37eb803f58db/rotations/north-west.png",
+   "south-east": "https://backblaze.pixellab.ai/file/pixellab-characters/6c4db6db-0a56-4dd9-b3d4-391d77f01e91/fa8813f2-912a-45a7-830d-37eb803f58db/rotations/south-east.png",
+   "south-west": "https://backblaze.pixellab.ai/file/pixellab-characters/6c4db6db-0a56-4dd9-b3d4-391d77f01e91/fa8813f2-912a-45a7-830d-37eb803f58db/rotations/south-west.png"
+  },
+  "netrunner_b": {
+   "east": "https://backblaze.pixellab.ai/file/pixellab-characters/6c4db6db-0a56-4dd9-b3d4-391d77f01e91/630c1f4e-4855-4a19-8fcf-92aff60e1615/rotations/east.png",
+   "west": "https://backblaze.pixellab.ai/file/pixellab-characters/6c4db6db-0a56-4dd9-b3d4-391d77f01e91/630c1f4e-4855-4a19-8fcf-92aff60e1615/rotations/west.png",
+   "north": "https://backblaze.pixellab.ai/file/pixellab-characters/6c4db6db-0a56-4dd9-b3d4-391d77f01e91/630c1f4e-4855-4a19-8fcf-92aff60e1615/rotations/north.png",
+   "south": "https://backblaze.pixellab.ai/file/pixellab-characters/6c4db6db-0a56-4dd9-b3d4-391d77f01e91/630c1f4e-4855-4a19-8fcf-92aff60e1615/rotations/south.png",
+   "north-east": "https://backblaze.pixellab.ai/file/pixellab-characters/6c4db6db-0a56-4dd9-b3d4-391d77f01e91/630c1f4e-4855-4a19-8fcf-92aff60e1615/rotations/north-east.png",
+   "north-west": "https://backblaze.pixellab.ai/file/pixellab-characters/6c4db6db-0a56-4dd9-b3d4-391d77f01e91/630c1f4e-4855-4a19-8fcf-92aff60e1615/rotations/north-west.png",
+   "south-east": "https://backblaze.pixellab.ai/file/pixellab-characters/6c4db6db-0a56-4dd9-b3d4-391d77f01e91/630c1f4e-4855-4a19-8fcf-92aff60e1615/rotations/south-east.png",
+   "south-west": "https://backblaze.pixellab.ai/file/pixellab-characters/6c4db6db-0a56-4dd9-b3d4-391d77f01e91/630c1f4e-4855-4a19-8fcf-92aff60e1615/rotations/south-west.png"
+  },
+  "royale_soldier_a": {
+   "east": "https://backblaze.pixellab.ai/file/pixellab-characters/6c4db6db-0a56-4dd9-b3d4-391d77f01e91/d5c6ac89-c224-4229-b676-45ad0d3a5584/rotations/east.png",
+   "west": "https://backblaze.pixellab.ai/file/pixellab-characters/6c4db6db-0a56-4dd9-b3d4-391d77f01e91/d5c6ac89-c224-4229-b676-45ad0d3a5584/rotations/west.png",
+   "north": "https://backblaze.pixellab.ai/file/pixellab-characters/6c4db6db-0a56-4dd9-b3d4-391d77f01e91/d5c6ac89-c224-4229-b676-45ad0d3a5584/rotations/north.png",
+   "south": "https://backblaze.pixellab.ai/file/pixellab-characters/6c4db6db-0a56-4dd9-b3d4-391d77f01e91/d5c6ac89-c224-4229-b676-45ad0d3a5584/rotations/south.png",
+   "north-east": "https://backblaze.pixellab.ai/file/pixellab-characters/6c4db6db-0a56-4dd9-b3d4-391d77f01e91/d5c6ac89-c224-4229-b676-45ad0d3a5584/rotations/north-east.png",
+   "north-west": "https://backblaze.pixellab.ai/file/pixellab-characters/6c4db6db-0a56-4dd9-b3d4-391d77f01e91/d5c6ac89-c224-4229-b676-45ad0d3a5584/rotations/north-west.png",
+   "south-east": "https://backblaze.pixellab.ai/file/pixellab-characters/6c4db6db-0a56-4dd9-b3d4-391d77f01e91/d5c6ac89-c224-4229-b676-45ad0d3a5584/rotations/south-east.png",
+   "south-west": "https://backblaze.pixellab.ai/file/pixellab-characters/6c4db6db-0a56-4dd9-b3d4-391d77f01e91/d5c6ac89-c224-4229-b676-45ad0d3a5584/rotations/south-west.png"
+  },
+  "royale_soldier_b": {
+   "east": "https://backblaze.pixellab.ai/file/pixellab-characters/6c4db6db-0a56-4dd9-b3d4-391d77f01e91/261cfd39-414a-403c-9e2b-f4ff789b2615/rotations/east.png",
+   "west": "https://backblaze.pixellab.ai/file/pixellab-characters/6c4db6db-0a56-4dd9-b3d4-391d77f01e91/261cfd39-414a-403c-9e2b-f4ff789b2615/rotations/west.png",
+   "north": "https://backblaze.pixellab.ai/file/pixellab-characters/6c4db6db-0a56-4dd9-b3d4-391d77f01e91/261cfd39-414a-403c-9e2b-f4ff789b2615/rotations/north.png",
+   "south": "https://backblaze.pixellab.ai/file/pixellab-characters/6c4db6db-0a56-4dd9-b3d4-391d77f01e91/261cfd39-414a-403c-9e2b-f4ff789b2615/rotations/south.png",
+   "north-east": "https://backblaze.pixellab.ai/file/pixellab-characters/6c4db6db-0a56-4dd9-b3d4-391d77f01e91/261cfd39-414a-403c-9e2b-f4ff789b2615/rotations/north-east.png",
+   "north-west": "https://backblaze.pixellab.ai/file/pixellab-characters/6c4db6db-0a56-4dd9-b3d4-391d77f01e91/261cfd39-414a-403c-9e2b-f4ff789b2615/rotations/north-west.png",
+   "south-east": "https://backblaze.pixellab.ai/file/pixellab-characters/6c4db6db-0a56-4dd9-b3d4-391d77f01e91/261cfd39-414a-403c-9e2b-f4ff789b2615/rotations/south-east.png",
+   "south-west": "https://backblaze.pixellab.ai/file/pixellab-characters/6c4db6db-0a56-4dd9-b3d4-391d77f01e91/261cfd39-414a-403c-9e2b-f4ff789b2615/rotations/south-west.png"
+  },
+  "space_marine_a": {
+   "east": "https://backblaze.pixellab.ai/file/pixellab-characters/6c4db6db-0a56-4dd9-b3d4-391d77f01e91/76eda704-0453-44e9-a5c4-cbb100f5f1d5/rotations/east.png",
+   "west": "https://backblaze.pixellab.ai/file/pixellab-characters/6c4db6db-0a56-4dd9-b3d4-391d77f01e91/76eda704-0453-44e9-a5c4-cbb100f5f1d5/rotations/west.png",
+   "north": "https://backblaze.pixellab.ai/file/pixellab-characters/6c4db6db-0a56-4dd9-b3d4-391d77f01e91/76eda704-0453-44e9-a5c4-cbb100f5f1d5/rotations/north.png",
+   "south": "https://backblaze.pixellab.ai/file/pixellab-characters/6c4db6db-0a56-4dd9-b3d4-391d77f01e91/76eda704-0453-44e9-a5c4-cbb100f5f1d5/rotations/south.png",
+   "north-east": "https://backblaze.pixellab.ai/file/pixellab-characters/6c4db6db-0a56-4dd9-b3d4-391d77f01e91/76eda704-0453-44e9-a5c4-cbb100f5f1d5/rotations/north-east.png",
+   "north-west": "https://backblaze.pixellab.ai/file/pixellab-characters/6c4db6db-0a56-4dd9-b3d4-391d77f01e91/76eda704-0453-44e9-a5c4-cbb100f5f1d5/rotations/north-west.png",
+   "south-east": "https://backblaze.pixellab.ai/file/pixellab-characters/6c4db6db-0a56-4dd9-b3d4-391d77f01e91/76eda704-0453-44e9-a5c4-cbb100f5f1d5/rotations/south-east.png",
+   "south-west": "https://backblaze.pixellab.ai/file/pixellab-characters/6c4db6db-0a56-4dd9-b3d4-391d77f01e91/76eda704-0453-44e9-a5c4-cbb100f5f1d5/rotations/south-west.png"
+  },
+  "space_marine_b": {
+   "east": "https://backblaze.pixellab.ai/file/pixellab-characters/6c4db6db-0a56-4dd9-b3d4-391d77f01e91/a8f9f04f-8d3d-4357-a06c-1bcb85853743/rotations/east.png",
+   "west": "https://backblaze.pixellab.ai/file/pixellab-characters/6c4db6db-0a56-4dd9-b3d4-391d77f01e91/a8f9f04f-8d3d-4357-a06c-1bcb85853743/rotations/west.png",
+   "north": "https://backblaze.pixellab.ai/file/pixellab-characters/6c4db6db-0a56-4dd9-b3d4-391d77f01e91/a8f9f04f-8d3d-4357-a06c-1bcb85853743/rotations/north.png",
+   "south": "https://backblaze.pixellab.ai/file/pixellab-characters/6c4db6db-0a56-4dd9-b3d4-391d77f01e91/a8f9f04f-8d3d-4357-a06c-1bcb85853743/rotations/south.png",
+   "north-east": "https://backblaze.pixellab.ai/file/pixellab-characters/6c4db6db-0a56-4dd9-b3d4-391d77f01e91/a8f9f04f-8d3d-4357-a06c-1bcb85853743/rotations/north-east.png",
+   "north-west": "https://backblaze.pixellab.ai/file/pixellab-characters/6c4db6db-0a56-4dd9-b3d4-391d77f01e91/a8f9f04f-8d3d-4357-a06c-1bcb85853743/rotations/north-west.png",
+   "south-east": "https://backblaze.pixellab.ai/file/pixellab-characters/6c4db6db-0a56-4dd9-b3d4-391d77f01e91/a8f9f04f-8d3d-4357-a06c-1bcb85853743/rotations/south-east.png",
+   "south-west": "https://backblaze.pixellab.ai/file/pixellab-characters/6c4db6db-0a56-4dd9-b3d4-391d77f01e91/a8f9f04f-8d3d-4357-a06c-1bcb85853743/rotations/south-west.png"
+  },
+  "survivor_a": {
+   "east": "https://backblaze.pixellab.ai/file/pixellab-characters/6c4db6db-0a56-4dd9-b3d4-391d77f01e91/3130d0cf-28d5-48d8-80a1-95427328e303/rotations/east.png",
+   "west": "https://backblaze.pixellab.ai/file/pixellab-characters/6c4db6db-0a56-4dd9-b3d4-391d77f01e91/3130d0cf-28d5-48d8-80a1-95427328e303/rotations/west.png",
+   "north": "https://backblaze.pixellab.ai/file/pixellab-characters/6c4db6db-0a56-4dd9-b3d4-391d77f01e91/3130d0cf-28d5-48d8-80a1-95427328e303/rotations/north.png",
+   "south": "https://backblaze.pixellab.ai/file/pixellab-characters/6c4db6db-0a56-4dd9-b3d4-391d77f01e91/3130d0cf-28d5-48d8-80a1-95427328e303/rotations/south.png",
+   "north-east": "https://backblaze.pixellab.ai/file/pixellab-characters/6c4db6db-0a56-4dd9-b3d4-391d77f01e91/3130d0cf-28d5-48d8-80a1-95427328e303/rotations/north-east.png",
+   "north-west": "https://backblaze.pixellab.ai/file/pixellab-characters/6c4db6db-0a56-4dd9-b3d4-391d77f01e91/3130d0cf-28d5-48d8-80a1-95427328e303/rotations/north-west.png",
+   "south-east": "https://backblaze.pixellab.ai/file/pixellab-characters/6c4db6db-0a56-4dd9-b3d4-391d77f01e91/3130d0cf-28d5-48d8-80a1-95427328e303/rotations/south-east.png",
+   "south-west": "https://backblaze.pixellab.ai/file/pixellab-characters/6c4db6db-0a56-4dd9-b3d4-391d77f01e91/3130d0cf-28d5-48d8-80a1-95427328e303/rotations/south-west.png"
+  }
+ }
+}

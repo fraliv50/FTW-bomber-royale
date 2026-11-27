@@ -1,0 +1,20 @@
+	step_move(e, delta, v)
+	if e.state == "idle":
+		check_pickup(e)
+		if v != Vector2i.ZERO and can_enter(e.gx + v.x, e.gy + v.y, e):
+			start_move(e, v); e.data["on_bomb"] = null
+	# Bomb placement works while moving too (essential for the original feel).
+	if bomb_input and disease.can_place_bombs():
+		var limit: int = int(e.data.get("max_bombs", max_bombs))
+		var active := 0
+		for other in entities:
+			if other.alive and other.kind == "bomb" and other.data.get("owner") == e:
+				active += 1
+		if active < limit and entity_at("bomb", e.gx, e.gy) == null:
+			var b := Entity.new("bomb", e.gx, e.gy)
+			b.timer = 2.0 * disease.roll_bomb_fuse_multiplier()
+			b.data["initial_fuse"] = b.timer; b.data["owner"] = e
+			b.blast_range = int(e.data.get("blast_range", blast_range))
+			entities.append(b); e.data["on_bomb"] = b
+			audio.play_sfx("place")
+			want_bomb = false

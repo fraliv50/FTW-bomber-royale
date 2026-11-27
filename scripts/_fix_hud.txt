@@ -1,0 +1,40 @@
+	# Mode-specific top bar (kept clear of the on-screen touch controls).
+	draw_rect(Rect2(0, 0, cols * CELL, 30), Color(0.02, 0.03, 0.06, 0.88), true)
+	if mode == "arcade":
+		var area: Dictionary = FaithfulData.area(area_index)
+		var keys_left := 0
+		var cp: Entity = entity_at("crystal", (cols - 2), (rows - 2))
+		if cp != null: keys_left = int(cp.data.get("keys_left", 0))
+		draw_string(f, Vector2(8, 21), "TIME %03d" % maxi(0, int(stage_time)), HORIZONTAL_ALIGNMENT_LEFT, -1, 16, Color(1.0, 0.9, 0.4))
+		draw_string(f, Vector2(140, 21), "KEYS %d" % keys_left, HORIZONTAL_ALIGNMENT_LEFT, -1, 16, Color(0.6, 1.0, 0.8))
+		draw_string(f, Vector2(250, 21), "SCORE %06d" % score, HORIZONTAL_ALIGNMENT_LEFT, -1, 16, Color.WHITE)
+		var bx: int = cols * CELL - 250
+		draw_string(f, Vector2(bx, 21), "BOMBERMEN %d" % lives, HORIZONTAL_ALIGNMENT_LEFT, -1, 16, Color(1.0, 0.6, 0.6))
+		draw_string(f, Vector2(8, board_h - 6), "%s  |  STAGE %d-%d/%d" % [area["name"], stage_index + 1, section_index + 1,
+			FaithfulData.section_count(area_index, stage_index)], HORIZONTAL_ALIGNMENT_LEFT, -1, 14, Color(0.7, 0.9, 1.0))
+		if boss_entity != null and boss_entity.alive:
+			draw_string(f, Vector2(cols * CELL - 210, board_h - 6), "BOSS %d%%" % int(boss_hp_ratio() * 100),
+				HORIZONTAL_ALIGNMENT_LEFT, -1, 14, Color(1.0, 0.4, 0.4))
+		if coin_timer > 0.0:
+			draw_string(f, Vector2(cols * CELL * 0.35, board_h - 6), "COIN RUSH %ds" % int(coin_timer),
+				HORIZONTAL_ALIGNMENT_LEFT, -1, 16, Color(1.0, 0.85, 0.2))
+	else:
+		draw_string(f, Vector2(8, 21), "WINS %d" % status_data["wins"], HORIZONTAL_ALIGNMENT_LEFT, -1, 16, Color(1.0, 0.9, 0.4))
+		draw_string(f, Vector2(120, 21), "TIME %03d" % maxi(0, int(round_time)), HORIZONTAL_ALIGNMENT_LEFT, -1, 16, Color.WHITE)
+		var st: Dictionary = FaithfulData.BATTLE_STAGES[status_data["stage"] % FaithfulData.BATTLE_STAGES.size()]
+		draw_string(f, Vector2(cols * CELL - 240, 21), str(st["name"]), HORIZONTAL_ALIGNMENT_LEFT, -1, 16, Color(0.7, 0.9, 1.0))
+		var card_x := 8.0
+		for i in range(net.player_count()):
+			var s: Dictionary = net.slots[i]
+			var col: Color = s.get("color", Color.WHITE)
+			draw_rect(Rect2(card_x, board_h - 26, 20, 20), col)
+			var alive: bool = bool(s.get("alive", true))
+			draw_string(f, Vector2(card_x + 24, board_h - 10), "P%d %s" % [i + 1, "IN" if alive else "OUT"],
+				HORIZONTAL_ALIGNMENT_LEFT, -1, 13, col)
+			card_x += 92
+	if invincible > 0.0:
+		draw_string(f, Vector2(cols * CELL - 160, board_h - 26), "INVINCIBLE %ds" % int(invincible),
+			HORIZONTAL_ALIGNMENT_LEFT, -1, 13, Color.WHITE)
+	if message_timer > 0.0:
+		draw_string(f, Vector2(cols * CELL * 0.18, rows * CELL * 0.45), message,
+			HORIZONTAL_ALIGNMENT_LEFT, -1, 26, Color.YELLOW)

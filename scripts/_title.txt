@@ -1,0 +1,18 @@
+		"title":
+			draw_rect(Rect2(0, 0, 1280, 660), Color(0.04, 0.06, 0.11), true)
+			var bg: Texture2D = load("res://assets/landing_menu.png") as Texture2D
+			if bg != null:
+				draw_texture_rect(bg, Rect2(0, 0, 1280, 660), false)
+			else:
+				var fb: Texture2D = cc0.gui.get("mapbg", null)
+				if fb != null:
+					draw_texture_rect(fb, Rect2(0, 0, 1280, 660), false)
+			# Hover highlight on the three clickable regions of the artwork.
+			if menu_hover >= 0 and menu_hover < menu_button_rects.size():
+				var r: Rect2 = menu_button_rects[menu_hover]
+				draw_rect(r, Color(1.0, 1.0, 1.0, 0.18), true)
+				draw_rect(r, Color(1.0, 1.0, 1.0, 0.9), false, 3.0)
+			# Small hint line; the artwork itself carries the labels.
+			draw_string(f, Vector2(430, 625), "CLICK A BUTTON  -  or SPACE / B / G",
+				HORIZONTAL_ALIGNMENT_LEFT, -1, 16, Color(1.0, 1.0, 1.0, 0.85))
+			return

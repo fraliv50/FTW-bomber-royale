@@ -1,0 +1,41 @@
+func advance_stage() -> void:
+	section_index += 1
+	var count: int = FaithfulData.section_count(area_index, stage_index)
+	if section_index < count:
+		build_section(); return
+
+	section_index = 0; stage_index += 1
+	if stage_index < FaithfulData.stage_count(area_index):
+		build_section(); return
+
+	stage_index = 0; area_index += 1
+	if area_index < FaithfulData.AREAS.size():
+		lives += 1
+		build_section(); return
+
+	# Final boss: dedicated arena and state, no wraparound.
+	area_index = FaithfulData.AREAS.size() - 1
+	stage_index = 0; section_index = 0
+	screen = "final_boss"
+	build_final_boss()
+
+
+func build_final_boss() -> void:
+	mount_system.detach()
+	cols = 32; rows = 13
+	grid = []; entities.clear()
+	renderer.setup_cc0(cc0, 5)
+	for y in range(rows):
+		var row := []
+		for x in range(cols):
+			if x == 0 or y == 0 or x == cols - 1 or y == rows - 1:
+				row.append(SOLID)
+			elif x % 2 == 0 and y % 2 == 0:
+				row.append(SOLID)
+			else:
+				row.append(EMPTY)
+		grid.append(row)
+	player = Entity.new("player", 1, 1); player.speed = move_speed
+	entities.append(player)
+	spawn_boss("bagura")
+	show_message("FINAL BOSS - BAGURA", 2.5)
